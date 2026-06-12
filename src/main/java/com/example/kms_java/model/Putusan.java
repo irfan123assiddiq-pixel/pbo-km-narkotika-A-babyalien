@@ -1,4 +1,4 @@
-package com.example.kms_java.model; // Perhatikan package-nya disesuaikan dengan Maven kamu
+package com.example.kms_java.model;
 
 public class Putusan {
     // Enkapsulasi: Semua field bersifat private
